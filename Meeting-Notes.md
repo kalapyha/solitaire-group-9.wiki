@@ -6,7 +6,7 @@
 - Reviewed the repository project files
 - Reviewed Local Environment: 
     - Local host: 3000 
-    - Check and install JSON Dependencies  "package.json" 
+    - Check and install JSON Dependencies  "package.json". Please see the Readme steps and use `npm i` and `npm start` to install and run locally. 
 
 **Next Steps**
 - Presentation is on February 8th 6:00PM 
