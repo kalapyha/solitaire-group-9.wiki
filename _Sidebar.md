@@ -1,3 +1,3 @@
-[Requirements](#)
-[Meeting Notes](#)
-[Data Models] (#)
+- [Requirements](#)
+- [Meeting Notes](#)
+- [Data Models](#)
