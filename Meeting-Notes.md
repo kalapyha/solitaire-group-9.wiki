@@ -18,6 +18,30 @@
 
 ***
 
+**January 20 2023**
+- Got to know each other a little bit
+- Discussed what time and day of the week might be the best for weekly standups
+- Discussed possible programming languages and tools that can be used based on each
+team member experience and preferences as well as the project needs
+- Briefly discussed possible application architecture designs, based on the languages and
+tools that could potentially be used
+- Decided to go with JavaScript, ReactJS, GitHub and GitHub Board
+- Emailed the facilitator to confirm that the above tools can be used for the project
+- Created an instant messaging channel for the group for better communication, so that if
+there are things that need to be discussed or decided on between the standups, that can
+be done in a quick and efficient way.
 
- 
+**Next Steps**
+- Each group member will come up with ideas for Assignment 1 Part I solutions, so that
+they can be discussed together and the group can decide which of them will be utilized
+in our solution
+- Will discuss the application architecture design in more detail
+- Will divide roles and responsibilities between team members (as by that point we will
+familiarize more with each other and also will be more certain about the actual
+technologies that will be used)
+- Will decide on the weekly standup time and day
+- Will plan the goals that need to be accomplished by the next standup for both Part I and
+Part II of the Assignment 1.
+
+*** 
 
