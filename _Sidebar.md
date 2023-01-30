@@ -2,3 +2,4 @@
 - [Meeting Notes](https://github.com/kalapyha/solitaire-group-9/wiki/Meeting-Notes)
 - Architecture
 - Data Models
+- Dependencies 
