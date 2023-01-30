@@ -1,4 +1,4 @@
-# Meeting notes page
+# Footer
 
-- [January 29 2023]()
-- [Google ](google.com)
+- [Meeting Notes Page](https://github.com/kalapyha/solitaire-group-9/wiki/Meeting-Notes)
+
