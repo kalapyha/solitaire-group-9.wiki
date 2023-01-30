@@ -9,4 +9,3 @@ Welcome to the solitaire-group-9 wiki!
 - Ilona Kutuzova: kutu0001@algonquinlive.com
 - Ali Linares: lina0002@algonquinlive.com
 
-## Important Links
