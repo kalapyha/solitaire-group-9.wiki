@@ -2,6 +2,8 @@ Welcome to the solitaire-group-9 wiki!
 
 ## About
 
+Collaborating on agile project for the following course: Software Development Project (CST8334_450) at Algonquin College.  
+
 ## Team
 - Mykola Khapatniukovskyi: kahp0002@algonqunlive.com
 - Zeyu Li:  li000746@algonquinlive.com
