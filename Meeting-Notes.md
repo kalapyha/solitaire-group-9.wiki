@@ -1,5 +1,10 @@
 ##  Meetings by Date 
 
+## Requirements
+- Meet at regular intervals, once a week and perform a pseudo-stand up.
+- Update each other in the pseudo-stand up on each other's progress
+- Discussions and key topics will be recorded 
+---
 **January 29 2023**
 - Project repository location: [Solitaire Group 9](https://github.com/kalapyha/solitaire-group-9)
 - Reviewed the Github task board: [https://github.com/users/kalapyha/projects/1](https://github.com/users/kalapyha/projects/1)
