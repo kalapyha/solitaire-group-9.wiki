@@ -5,6 +5,20 @@
 - Update each other in the pseudo-stand up on each other's progress
 - Discussions and key topics will be recorded 
 ---
+
+**February 01 2023**
+- Decided to assign yourself to a task so everyone can work individually on a specific part. You can find all the tasks here https://github.com/kalapyha/solitaire-group-9/issues/18
+- You can share your doc in `Teams` after your changes
+- Need to investigate the possibility to upgrade our repo to Organisation
+- We added `Storybook` so you can check Doc for our components. 
+- Reviewed a Pull Request and discussed the process of reviewing/merging/commenting/requesting changes etc. 
+
+**Next Steps**
+- Would be good to finish your part by Sunday current week 
+
+--- 
+
+
 **January 29 2023**
 - Project repository location: [Solitaire Group 9](https://github.com/kalapyha/solitaire-group-9)
 - Reviewed the Github task board: [https://github.com/users/kalapyha/projects/1](https://github.com/users/kalapyha/projects/1)
