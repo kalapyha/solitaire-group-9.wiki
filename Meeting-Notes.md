@@ -14,7 +14,9 @@
 - Reviewed a Pull Request and discussed the process of reviewing/merging/commenting/requesting changes etc. 
 
 **Next Steps**
-- Would be good to finish your part by Sunday current week 
+- Would be good to finish your part by Sunday of the current week (90% of the tasks should be done)
+- Prepare for the presentation 
+- Need to do a review and planning
 
 --- 
 
