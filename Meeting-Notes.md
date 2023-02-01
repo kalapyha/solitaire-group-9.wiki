@@ -12,11 +12,13 @@
 - Need to investigate the possibility to upgrade our repo to Organisation
 - We added `Storybook` so you can check Doc for our components. 
 - Reviewed a Pull Request and discussed the process of reviewing/merging/commenting/requesting changes etc. 
+- Review all the initial requirements for the code part. 
 
 **Next Steps**
 - Would be good to finish your part by Sunday of the current week (90% of the tasks should be done)
 - Prepare for the presentation 
-- Need to do a review and planning
+- Need to do a review and planning (brush up on the presentation part) 
+
 
 --- 
 
