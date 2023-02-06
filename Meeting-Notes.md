@@ -18,6 +18,11 @@
 - Reviewed file(s) location
 - Talked about presentation structure
 
+Action items:
+Create the PowerPoint presentation for Wednesday's presentation.
+Finalize the final report and send it for review by next Tuesday.
+Organize a practice session for the team to better prepare for Wednesday's presentation.
+
 **Next Steps**
 - Meet on February 7 2023 at 1:00PM for demo practice run
 - Finish Assignment 1 and share deliverables for review on February 7 2023 
