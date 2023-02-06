@@ -4,6 +4,26 @@
 - Meet at regular intervals, once a week and perform a pseudo-stand up.
 - Update each other in the pseudo-stand up on each other's progress
 - Discussions and key topics will be recorded 
+
+---
+
+**February 5 2023**
+
+- Team Updates on their respective work for Assignment 01
+- Reviewed Preliminary Rough Draft: (https://algonquinlivecom.sharepoint.com/_layouts/15/sharepoint.aspx) 
+- Reviewed working prototype
+- Reviewed Current System Implementation 
+- Reviewed User Stories
+- Reviewed Sprint project plan
+- Reviewed file(s) location
+- Talked about presentation structure
+
+**Next Steps**
+- Meet on February 7 2023 at 1:00PM for demo practice run
+- Finish Assignment 1 and share deliverables for review on February 7 2023 
+- Submit Assignment 1 deliverables on brightspace before 6:00PM on February 7 20223
+
+
 ---
 
 **February 01 2023**
