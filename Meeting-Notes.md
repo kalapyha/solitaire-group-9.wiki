@@ -7,6 +7,19 @@
 
 ---
 
+**February 12 2023**
+
+- Team Updates on their respective work for Assignment 02
+- Reviewed requirements for Assignment 02 and agreed to follow up with the professor to clarify some questions. 
+- Agreed that we should finish the main logic code to put everything together for all the major requirements during our second sprint.
+- Nick is on vacation from March 9th to March 18th. Will try to be online and join the meetings.  
+- Agreed to schedule another meeting next week to discuss Jira flow and settings. 
+
+**Next Steps**
+- Meet next week to discuss the Jira setup and project progress as well as clarify requirements for the second part of the assignment. 
+
+---
+
 **February 5 2023**
 
 - Team Updates on their respective work for Assignment 01
